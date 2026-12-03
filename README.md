@@ -1,6 +1,6 @@
 # AOS Collaboration
 
-Please refer to the [_AOS Collaboration: Iterative Development and Evaluation of Evidence Exchange_](https://research.aoscollaboration.com/) final report and poster for further detail about this project's design, experiments, and findings.
+Please refer to the [_AOS Collaboration: Iterative Development and Evaluation of Evidence Exchange_](https://research.aoscollaboration.com/) final report and poster for further details about this project's design, experiments, and findings.
 
 ## GUI demo run
 
