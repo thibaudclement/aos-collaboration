@@ -1,5 +1,7 @@
 # AOS Collaboration
 
+Please refer to the [_AOS Collaboration: Iterative Development and Evaluation of Evidence Exchange_](https://research.aoscollaboration.com/) final report and poster for further detail about this project's design, experiments, and findings.
+
 ## GUI demo run
 
 A focused demo of collaboration between agents, built on AOS’s workspace, task, and model-client infrastructure: request and review evidence from separate workspaces, then record a shared decision. It includes 265 PiSAs scenarios and 136 saved conversations, with `governed-v1`, `observed-v2`, and `integrated-v3` available for new collaborations.
